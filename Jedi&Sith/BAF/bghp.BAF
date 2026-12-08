@@ -1,0 +1,44 @@
+IF
+	OR(2)
+		Kit(Myself,JEDI)
+		Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		ChangeAIScript("JS!CLASS",OVERRIDE)
+END
+
+IF
+	HPGT(Myself,23)
+	HaveSpell(BARBARIAN_RAGE)
+THEN
+	RESPONSE #100
+		ReallyForceSpellRES("BGHP12",Myself) // No such index
+		ChangeAIScript("",OVERRIDE)
+END
+
+IF
+	HPGT(Myself,19)
+	!HaveSpell(BARBARIAN_RAGE)
+THEN
+	RESPONSE #100
+		ReallyForceSpellRES("BGHP10",Myself) // No such index
+		ChangeAIScript("",OVERRIDE)
+END
+
+IF
+	HPLT(Myself,24)
+	HaveSpell(BARBARIAN_RAGE)
+THEN
+	RESPONSE #100
+		ChangeAIScript("",OVERRIDE)
+END
+
+IF
+	HPLT(Myself,20)
+	!HaveSpell(BARBARIAN_RAGE)
+THEN
+	RESPONSE #100
+		ChangeAIScript("",OVERRIDE)
+END
+
+

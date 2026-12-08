@@ -1,0 +1,481 @@
+IF
+	Global("AdjustTitle","LOCALS",1)
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+	!LevelLT(Myself,21)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT05",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",1)
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+	!LevelLT(Myself,16)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT04",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",1)
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+	!LevelLT(Myself,11)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT03",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",1)
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+	!LevelLT(Myself,6)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT02",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",1)
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+	!LevelLT(Myself,1)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT01",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",2)
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+	!LevelLT(Myself,21)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT15",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",2)
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+	!LevelLT(Myself,16)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT14",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",2)
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+	!LevelLT(Myself,11)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT13",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",2)
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+	!LevelLT(Myself,6)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT12",Myself) // No such index
+END
+
+IF
+	Global("AdjustTitle","LOCALS",2)
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+	!LevelLT(Myself,1)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",0)
+		ApplySpellRES("JS!TT11",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",21)
+	!LevelLT(Myself,21)
+	!Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",21)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",16)
+	!LevelLT(Myself,16)
+	!Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",16)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",11)
+	!LevelLT(Myself,11)
+	!Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",11)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",6)
+	!LevelLT(Myself,6)
+	!Alignment(Myself,MASK_GOOD)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",6)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",21)
+	!LevelLT(Myself,21)
+	!Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",21)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",16)
+	!LevelLT(Myself,16)
+	!Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",16)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",11)
+	!LevelLT(Myself,11)
+	!Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",11)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+END
+
+IF
+	GlobalLT("MyLastLevel","LOCALS",6)
+	!LevelLT(Myself,6)
+	!Alignment(Myself,MASK_EVIL)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		SetGlobal("MyLastLevel","LOCALS",6)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+END
+
+IF
+	Alignment(Myself,LAWFUL_GOOD)
+	ReputationLT(Myself,9)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,LAWFUL_NEUTRAL)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,NEUTRAL_GOOD)
+	ReputationLT(Myself,9)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,NEUTRAL)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,CHAOTIC_GOOD)
+	ReputationLT(Myself,9)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,CHAOTIC_NEUTRAL)
+		ApplySpellRES("JS!TTLF",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,LAWFUL_NEUTRAL)
+	ReputationLT(Myself,5)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",2)
+		ChangeAlignment(Myself,LAWFUL_EVIL)
+		Continue()
+END
+
+IF
+	Alignment(Myself,NEUTRAL)
+	ReputationLT(Myself,5)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",2)
+		ChangeAlignment(Myself,NEUTRAL_EVIL)
+		Continue()
+END
+
+IF
+	Alignment(Myself,CHAOTIC_NEUTRAL)
+	ReputationLT(Myself,5)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",2)
+		ChangeAlignment(Myself,CHAOTIC_EVIL)
+		Continue()
+END
+
+IF
+	Alignment(Myself,LAWFUL_EVIL)
+	ReputationGT(Myself,12)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,LAWFUL_NEUTRAL)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,NEUTRAL_EVIL)
+	ReputationGT(Myself,12)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,NEUTRAL)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,CHAOTIC_EVIL)
+	ReputationGT(Myself,12)
+THEN
+	RESPONSE #100
+		ChangeAlignment(Myself,CHAOTIC_NEUTRAL)
+		ApplySpellRES("JS!TTLE",Myself) // No such index
+		Continue()
+END
+
+IF
+	Alignment(Myself,LAWFUL_NEUTRAL)
+	ReputationGT(Myself,16)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",1)
+		ChangeAlignment(Myself,LAWFUL_GOOD)
+		Continue()
+END
+
+IF
+	Alignment(Myself,NEUTRAL)
+	ReputationGT(Myself,16)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",1)
+		ChangeAlignment(Myself,NEUTRAL_GOOD)
+		Continue()
+END
+
+IF
+	Alignment(Myself,CHAOTIC_NEUTRAL)
+	ReputationGT(Myself,16)
+THEN
+	RESPONSE #100
+		SetGlobal("AdjustTitle","LOCALS",1)
+		ChangeAlignment(Myself,CHAOTIC_GOOD)
+		Continue()
+END
+
+IF
+	!Detect(NearestEnemyOf(Myself))
+	Alignment(Myself,MASK_EVIL)
+	Kit(Myself,JEDI)
+	Global("slayer10","GLOBAL",0)
+THEN
+	RESPONSE #100
+		DestroyItem("JS!JSW0A")
+		DestroyItem("JS!JSW0B")
+		DestroyItem("JS!JSW1A")
+		DestroyItem("JS!JSW1B")
+		DestroyItem("JS!JSW2A")
+		DestroyItem("JS!JSW2B")
+		DestroyItem("JS!JSW3A")
+		DestroyItem("JS!JSW3B")
+		DestroyItem("JS!JSW4A")
+		DestroyItem("JS!JSW4B")
+		AddKit(SITH)
+		SetGlobal("AdjustTitle","LOCALS",0)
+END
+
+IF
+	!Detect(NearestEnemyOf(Myself))
+	Alignment(Myself,MASK_GOOD)
+	Kit(Myself,SITH)
+	Global("slayer10","GLOBAL",0)
+THEN
+	RESPONSE #100
+		DestroyItem("JS!SSW0A")
+		DestroyItem("JS!SSW0B")
+		DestroyItem("JS!SSW1A")
+		DestroyItem("JS!SSW1B")
+		DestroyItem("JS!SSW2A")
+		DestroyItem("JS!SSW2B")
+		DestroyItem("JS!SSW3A")
+		DestroyItem("JS!SSW3B")
+		DestroyItem("JS!SSW4A")
+		DestroyItem("JS!SSW4B")
+		AddKit(JEDI)
+		SetGlobal("AdjustTitle","LOCALS",0)
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,MALE)
+	Race(Myself,HUMAN)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_MALE_HUMAN)
+		Continue()
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,FEMALE)
+	Race(Myself,HUMAN)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_FEMALE_HUMAN)
+		Continue()
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,MALE)
+	Race(Myself,GNOME)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_MALE_GNOME)
+		Continue()
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,FEMALE)
+	Race(Myself,GNOME)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_FEMALE_GNOME)
+		Continue()
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,MALE)
+	OR(2)
+		Race(Myself,ELF)
+		Race(Myself,HALF_ELF)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_MALE_ELF)
+		Continue()
+END
+
+IF
+	Global("AnimationChanged","LOCALS",0)
+	Gender(Myself,FEMALE)
+	OR(2)
+		Race(Myself,ELF)
+		Race(Myself,HALF_ELF)
+THEN
+	RESPONSE #100
+		SetGlobal("AnimationChanged","LOCALS",1)
+		Polymorph(MAGE_FEMALE_ELF)
+		Continue()
+END
+
+IF
+	Global("GearGained","LOCALS",0)
+	OR(2)
+		Global("TurnDay","AR4000",1)
+		GlobalGT("NewBG1","AR0015",0)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		SetGlobal("GearGained","LOCALS",1)
+		ReallyForceSpellRES("JS!AB01",Myself) // No such index
+		ReallyForceSpellRES("JS!BOOK",Myself)
+END
+
+IF
+	Global("GearGained","LOCALS",0)
+	OR(2)
+		Global("TurnDay","AR4000",1)
+		GlobalGT("NewBG1","AR0015",0)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		SetGlobal("GearGained","LOCALS",1)
+		ReallyForceSpellRES("JS!AB11",Myself) // No such index
+		ReallyForceSpellRES("JS!BOOK",Myself)
+END
+
+IF
+	GlobalLT("GearGained","LOCALS",2)
+	Global("NewGame","AR0602",1)
+	Global("TakeImportItems","AR0602",1)
+	Kit(Myself,JEDI)
+THEN
+	RESPONSE #100
+		Wait(1)
+		SetGlobal("GearGained","LOCALS",2)
+		ReallyForceSpellRES("JS!AB01",Myself) // No such index
+		ReallyForceSpellRES("JS!BOOK",Myself)
+END
+
+IF
+	GlobalLT("GearGained","LOCALS",2)
+	Global("NewGame","AR0602",1)
+	Global("TakeImportItems","AR0602",1)
+	Kit(Myself,SITH)
+THEN
+	RESPONSE #100
+		Wait(1)
+		SetGlobal("GearGained","LOCALS",2)
+		ReallyForceSpellRES("JS!AB11",Myself) // No such index
+		ReallyForceSpellRES("JS!BOOK",Myself)
+END

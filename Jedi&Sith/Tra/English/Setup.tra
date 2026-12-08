@@ -1,0 +1,619 @@
+@77051=~Jedi & Sith Kits (ToB Required)~
+
+@77052=~Jedi~
+@77053=~The Jedi are well known for their talent in manipulating The Force. Their Force powers can penetrate magic resistance. The Jedi are good at fighting with lightsabers, but can not fight in armors.
+
+Advantages:
+-Gain Jedi gears automatically.
+-Immune to fear at 4th level, immune to disease at 8th level, immune to control at 12th level, immune to confusion at 16th level, immune to level drain at 21st level.
+-Gain +1 AC bonus every 6 levels starting at 1st level.
+-Gain one Force point every 3 levels starting at 1st level.(One Force point can use any of your learned Force powers once.)
+-Learn a new Force power every 2 levels starting at 1st level and ending at 19th level.
+-Learn a new lightsaber form every 3 levels starting at 1st level and ending at 19th level.(You can use your lightsaber to change the forms at will.)
+-Can learn new HLAs.
+
+Disadvantages:
+-Can not use any armor and headgear in the game.
+-Can not use any missile weapon.
+-Can only gain 2 stars at bastard sword, two-handed great sword, short sword. Can only gain 1 star at katana, scimitar, dagger. Can not gain any star at non-bladed weapon. Can only gain 2 stars at two weapon style.
+-Can not learn the following fighter HLAs: Greater Whirlwind Attack, Power Attack, Critical Strike, Smite, Hardiness, War Cry. And can only learn the other figher HLAs no more than 5 times.
+-Can not be dual-class.~
+
+@77054=~Sith~
+@77055=~The Sith are much like the Jedi, except for they believe in the dark side of The Force while the Jedi believe in the light side of The Force. 
+
+Advantages:
+-Gain Sith gears automatically.
+-Immune to fear at 4th level, immune to poison at 8th level, immune to charm at 12th level, immune to confusion at 16th level, immune to death magic at 21st level.
+-Gain +1 AC bonus every 6 levels starting at 1st level.
+-Gain one Force point every 3 levels starting at 1st level.(One Force point can use any of your learned Force powers once.)
+-Learn a new Force power every 2 levels starting at 1st level and ending at 19th level.
+-Learn a new lightsaber form every 3 levels starting at 1st level and ending at 19th level.(You can use your lightsaber to change the forms at will.)
+-Can learn new HLAs.
+
+Disadvantages:
+-Can not use any armor and headgear in the game.
+-Can not use any missile weapon.
+-Can only gain 2 stars at bastard sword, two-handed great sword, short sword. Can only gain 1 star at katana, scimitar, dagger. Can not gain any star at non-bladed weapon. Can only gain 2 stars at two weapon style.
+-Can not learn the following fighter HLAs: Greater Whirlwind Attack, Power Attack, Critical Strike, Smite, Hardiness, War Cry. And can only learn the other figher HLAs no more than 5 times.
+-Can not be dual-class.~
+
+@77056=~Lightsaber Forms~
+@77057=~Determination(Form I)~
+@77058=~Contention(Form II)~
+@77059=~Resilience(Form III)~
+@770510=~Aggression(Form IV)~
+@770511=~Perseverance(Form V)~
+@770512=~Balance(Form VI)~
+@770513=~Ferocity(Form VII)~
+
+@770514=~Force Powers~
+@770515=~Boost Force Point
+
+This ability boosts your Force Point by 1 permanently, which give you aditional use of your learned Force powers.~
+
+@770516=~Heal~
+@770517=~Drain~
+@770518=~Haste~
+@770519=~Slow~
+@770520=~Force Sight~
+@770521=~Force Shield~
+@770522=~Force Breach~
+@770523=~Energy Resistance~
+@770524=~Force Barrier~
+@770525=~Force Wave~
+@770526=~Force Lightning~
+@770527=~Battle Meditation~
+@770528=~This Force Effect can not stack.~
+
+@770529=~Force Defensing~
+@770530=~Force Defensing(Non-Evil Only)
+
+You have become a master of Force manipulating, you can even dodge your enemey's attack just by instinct. This ability permanently gives you +1 AC bonus. You can only take this ability thrice.~
+
+@770531=~Force Arming~
+@770532=~Force Arming(Non-Good Only)
+
+You have become a master of Force manipulating, you soak the Force into your arms to achieve ultimate power. This ability permanently gives you +1 thac0 bonus and +1 damage bonus. You can only take this ability thrice.~
+
+@770533=~Force Connection~
+@770534=~Force Connection(Non-Evil Only)
+
+You build up a strong connection with the Force, which can absorb part of the physical damage you suffered. The connection permanently gives you +5% physical resistance. You can only take this ability thrice.~
+
+@770535=~Force Injection~
+@770536=~Force Injection(Non-Good Only)
+
+You have been feeding upon the Force for a long time, which makes you much tougher to survive. This ability permanently gives you +15 hit points. You can only take this ability thrice.~
+
+@770537=~Force Agility~
+@770538=~Force Agility(Non-Evil Only)
+
+You are wonder of the Force, you walk as fly without an effort. This ability permanently makes you walk 50% faster than normal person. You can only take this ability once.~
+
+@770539=~Force Constitution~
+@770540=~Force Constitution(Non-Good Only)
+
+You and the Force become one, you recover yourself through the Force whenever and wherever. This ability permanently makes you regenerate one hp every two seconds. You can only take this ability once.~
+
+@770541=~Initiate~
+@770542=~Padawan~
+@770543=~Jedi Knight~
+@770544=~Jedi Master~
+@770545=~Jedi Grand Master~
+@770546=~Minion~
+@770547=~Acolyte~
+@770548=~Sith Warrior~
+@770549=~Sith Lord~
+@770550=~Sith Dark Lord~
+@770551=~Fallen Jedi~
+@770552=~Exiled Sith~
+
+@770561=~Time Evade~
+@770562=~Time Slow~
+
+@770581=~Lightsaber Forms & Force Powers~
+@770582=~Lightsaber Forms & Force Powers
+
+This is an excellent book for a Force user. This book records the seven forms of lightsaber combat and fourteen kinds of the Force powers.
+ 
+** Lightsaber Forms **
+--Determination(Form I): -1 AC bonus, +2 thac0 bonus
+--Contention(Form II): -4 AC penalty vs missile, +2 thac0 bonus, +2 damage
+--Resilience(Form III): +1 AC bonus, +4 AC bonus vs missile, -2 thac0 bonus
+--Aggression(Form IV): +1 AC bonus, -4 AC penalty vs missile, +1 luck
+--Perseverance(Form V): -2 AC penalty, +4 AC bonus vs missile, +1 saving throws bonus
+--Balance(Form VI): Normal State
+--Ferocity(Form VII): -2 AC penalty, -2 saving throws penalty, +3 luck, +1 attack number
+
+** Force Powers **
+Universal Powers:
+--Force Sight: Dispel enemy illusion spells each round for 10 rounds.
+--Force Shield: Make the caster immune to dispel magic, and also protected from magic attack spell once. This lasts 10 rounds + 5 rounds / 5 levels(until 21st level).
+--Force Breach: Breach and dispel all of the specific and combat protections on the target creature.
+--Energy Resistance: Confer the caster 25% (50% at 16th level, 75% at 21st level) resistance against all energy attacks for 10 rounds.
+--Force Barrier: Confer the caster 40% (50% at 16th level, 60% at 21st level) resistance against all physical attacks for 5 rounds.
+--Battle Meditation: Confer +2 bonus of AC, thac0, damage, saving throws and 1 hp per second regeneration to all ally creatures for 10 rounds. The area of effect is 30 foot radius.
+
+Light Side Powers:
+--Heal: Heal ally creatures 2d8 +1/level(until 20th level) hps. The area of effect is 30 foot radius.
+--Haste: Make ally creatures hasted for 10 rounds + 5 rounds / 5 levels(until 21st level). The area of effect is 30 foot radius.
+--Force Wave: Push away the enemies and cause 1d6 (2d6 at 20th level, 3d6 at 25th level) crushing damage with no save. The victims must make a save vs spell with -2 (-3 at 20th level, -4 at 25th level) penalty, or will be knocked unconscious for 5 rounds. The area of effect is 30 foot radius.
+--Time Evade: Evade from time flow for 2 rounds.
+
+Dark Side Powers:
+--Drain: Drain the victim 2d8 +1/level(until 20th level) hps with no save.
+--Slow: Make the enemies slowed for 5 rounds, if the victims fail a save vs spell with -1 (-2 at 6th level, -3 at 11th level, -4 at 16th level) penalty. The area of effect is 30 foot radius.
+--Force Lightning: Cause 6d6 (8d6 at 20th level, 10d6 at 25th level) electric damage to the enemies and stun the victms 3 rounds. But if the victms successfully make a save vs spell (with -1 penalty at 20th level, -2 penalty at 25th level), they will only suffer half of the damage and won't be stunned.
+--Time Slow: Slow time flow for 2 rounds.
+
+May the Force be with you!
+
+~
+
+@7705101=~Force Stone~
+@7705102=~Force Stone
+
+Normally, a Force user can manipulate the Force with his/her will freely, and needn't a Force Stone. However, in Toril, you have to use a Force Stone to build up your connection with the Force.~
+
+@7705103=~Robe of Initiate~
+@7705104=~Robe of Initiate
+
+This is a common robe for a Initiate. It can only provide a little defence.
+
+STATISTICS:
+
+Base AC: 6
+Weight: 3~
+
+@7705105=~Robe of Padawan~
+@7705106=~Robe of Padawan
+
+A Padawan usually receives a robe of this kind as a gift from his/her master. It can provide some basic defence.
+
+STATISTICS:
+
+Base AC: 4
+Weight: 3~
+
+@7705107=~Robe of Jedi Knight~
+@7705108=~Robe of Jedi Knight
+
+The Jedi Knights are often assigned some dangerous mission. They need some robes like this to provide a considerable defence.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +1 bonus
+Charisma Bonus: +2
+Weight: 3~
+
+@7705109=~Robe of Jedi Master~
+@7705110=~Robe of Jedi Master
+
+As an important character of The Jedi Order, a Jedi Master must know how to protect himself/herself.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +2 bonus
+Wisdom Bonus: +2
+Charisma Bonus: +2
+Weight: 3~
+
+@7705111=~Robe of Jedi Grand Master~
+@7705112=~Robe of Jedi Grand Master
+
+Only the Grand Master of The Jedi has the qualification to wear this robe.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +2 bonus
+Wisdom Bonus: +3
+Charisma Bonus: +3
+Weight: 3~
+
+@7705113=~Robe of Minion~
+@7705114=~Robe of Minion
+
+This is a common robe for a Minion. It can only provide a little defence.
+
+STATISTICS:
+
+Base AC: 6
+Weight: 3~
+
+@7705115=~Robe of Acolyte~
+@7705116=~Robe of Acolyte
+
+An Acolyte usually receives a robe of this kind as a reward from his/her lord. It can provide some basic defence.
+
+STATISTICS:
+
+Base AC: 4
+Weight: 3~
+
+@7705117=~Robe of Sith Warrior~
+@7705118=~Robe of Sith Warrior
+
+The Sith Warriors are often assigned some dangerous mission. They need some robes like this to provide a considerable defence.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +1 bonus
+Weight: 3~
+
+@7705119=~Robe of Sith Lord~
+@7705120=~Robe of Sith Lord
+
+As an important character of The Sith Order, a Sith Lord must know how to protect himself/herself.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +2 bonus
+Wisdom Bonus: +2
+Charisma Bonus: +2
+Weight: 3~
+
+@7705121=~Robe of Sith Dark Lord~
+@7705122=~Robe of Sith Dark Lord
+
+Only the Dark Lord of The Sith has the grandness to wear this robe.
+
+STATISTICS:
+
+Base AC: 3
+Saving Throws: +2 bonus
+Wisdom Bonus: +3
+Charisma Bonus: +3
+Weight: 3~
+
+@7705141=~Blue Lightsaber~
+@7705142=~Blue Short Lightsaber~
+@7705143=~Blue Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi.
+
+STATISTICS:
+
+Damage: 2D12 magic damage
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705144=~Blue Short Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8 magic damage
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705145=~Blue Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi.
+
+STATISTICS:
+
+Damage: 2D12+1 magic damage
+Thac0: +1 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705146=~Blue Short Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+1 magic damage
+Thac0: +1 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705147=~Blue Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi.
+
+STATISTICS:
+
+Damage: 2D12+2 magic damage
+Thac0: +2 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705148=~Blue Short Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+2 magic damage
+Thac0: +2 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705149=~Blue Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi.
+
+STATISTICS:
+
+Damage: 2D12+3 magic damage
+Thac0: +3 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705150=~Blue Short Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+3 magic damage
+Thac0: +3 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705151=~<CHARNAME>'s Lightsaber
+
+When you achieved the rank of Jedi Grand Master, The Jedi Order presented you this lightsaber as the symbol of the leadership.
+
+STATISTICS:
+
+Damage: 2D12+4 magic damage
+Thac0: +4 bonus
+AC: +2 bonus
+Enchantment: 4
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705152=~Blue Short Lightsaber
+
+A Blue Lightsaber is usually wield by a Jedi. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+4 magic damage
+Thac0: +4 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705153=~<CHARNAME>'s Lightsaber~
+
+@7705171=~Red Lightsaber~
+@7705172=~Red Short Lightsaber~
+@7705173=~Red Lightsaber
+
+A Red Lightsaber is usually wield by a Sith.
+
+STATISTICS:
+
+Damage: 2D12 magic damage
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705174=~Red Short Lightsaber
+
+A Red Lightsaber is usually wield by a Sith. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8 magic damage
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705175=~Red Lightsaber
+
+A Red Lightsaber is usually wield by a Sith.
+
+STATISTICS:
+
+Damage: 2D12+1 magic damage
+Thac0: +1 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705176=~Red Short Lightsaber
+
+A Red Lightsaber is usually wield by a Sith. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+1 magic damage
+Thac0: +1 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705177=~Red Lightsaber
+
+A Red Lightsaber is usually wield by a Sith.
+
+STATISTICS:
+
+Damage: 2D12+2 magic damage
+Thac0: +2 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705178=~Red Short Lightsaber
+
+A Red Lightsaber is usually wield by a Sith. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+2 magic damage
+Thac0: +2 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705179=~Red Lightsaber
+
+A Red Lightsaber is usually wield by a Sith.
+
+STATISTICS:
+
+Damage: 2D12+3 magic damage
+Thac0: +3 bonus
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705180=~Red Short Lightsaber
+
+A Red Lightsaber is usually wield by a Sith. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+3 magic damage
+Thac0: +3 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705181=~<CHARNAME>'s Lightsaber
+
+After you defeated the previous Sith Dark Lord, you looted his personal lightsaber and re-constructed it to be you own.
+
+STATISTICS:
+
+Damage: 2D12+6 magic damage
+Thac0: +6 bonus
+Enchantment: 4
+Special: No strength bonus, Change lightsaber forms at will
+Weight: 5
+Speed Factor: 1
+Proficiency Type: Long Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705182=~Red Short Lightsaber
+
+A Red Lightsaber is usually wield by a Sith. This short type is usually been used in the off hand.
+
+STATISTICS:
+
+Damage: 2D8+4 magic damage
+Thac0: +4 bonus
+Special: No strength bonus, decrease the penalty of two weapon style
+Weight: 4
+Speed Factor: 0
+Proficiency Type: Short Sword
+Type: 1-handed
+Usable By:
+ Jedi
+ Sith~
+
+@7705183=~<CHARNAME>'s Lightsaber~
